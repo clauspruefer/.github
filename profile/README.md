@@ -11,10 +11,11 @@
 
 ---
 
-I am Claus Prüfer 🧑‍💻, a professional C++, Python and JavaScript developer passionate about software engineering,
-systems design, and web technologies.
+I am Claus Prüfer 🧑‍💻, a professional C++, Python and JavaScript developer passionate about software
+engineering, systems design, and web technologies.
 
-I leverage 🔬 AI-assisted engineering and clean architecture to build robust, scalable software.
+I build robust, scalable software rooted in classical, deterministic OOP clean architecture—integrating
+🔬 AI-assisted engineering selectively  where it meets strict architectural standards.
 
 🤝 Check out my company profile: [WEBcodeX on GitHub](https://github.com/WEBcodeX1) 🤝<br>
 ✍️ Read my latest tech insights: [Der IT Prüfer](http://der-it-pruefer.de) ✍️
